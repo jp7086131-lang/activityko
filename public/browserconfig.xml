@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<browserconfig>
+  <msapplication>
+    <tile>
+      <square150x150logo src="/logo192.png"/>
+      <TileColor>#0f1419</TileColor>
+    </tile>
+    <notification>
+      <polling-uri src="/notifications"/>
+      <polling-uri2 src="/notifications?EnableNotificationQueue=1"/>
+      <polling-frequency>30</polling-frequency>
+      <notification-platform>WNS</notification-platform>
+    </notification>
+  </msapplication>
+</browserconfig>
